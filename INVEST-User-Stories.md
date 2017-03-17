@@ -1,10 +1,22 @@
-As a avid Battleship player, I want to be able to select different difficulties so my friends can play the game, or I can get an extra challenge. 
+Mark Sprouse
+Card:
+As a Battleship Player, I want the AI in hard-mode to respond to its hits in order to increase its chances of hitting my ships so that the difficulty is higher and the challenge is greater.
 
-Developer: How should the easy and hard versions of the game be different from one another?
+Conversation:
+* The AI will fire randomly around the board when in easy mode
+* The will begin firing randomly around the board when in hard mode
+* When it gets a hit, it will fire around that hit for the next shots until it has no more shots around that spot or it hits another location
+* Once the trail is cold, it will return to firing randomly
 
-User: The easy version should have the same ship placement every time, and the hard version should randomly place the ships. Also the easy version should have a set pattern to it's firing, but the hard version should shoot randomly, and know if it hit a square, it should shoot around that area. 
-
-[CONFIRMATION]
+Confirmation:
+-Start a game and place all ships
+-Fire on their board
+-Check to see that the AI fired upon the player's board
+-Fire on their board
+-Check to see if the shot is another random location if the previous shot was a miss
+-Fire again
+-Check to see if the shot is adjacent to the last shot if it was a hit
+-Fire until both cases above have been executed     
 
 
 Dakota Zaengle:
