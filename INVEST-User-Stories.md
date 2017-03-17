@@ -9,14 +9,14 @@ Conversation:
 * Once the trail is cold, it will return to firing randomly
 
 Confirmation:
--Start a game and place all ships
--Fire on their board
--Check to see that the AI fired upon the player's board
--Fire on their board
--Check to see if the shot is another random location if the previous shot was a miss
--Fire again
--Check to see if the shot is adjacent to the last shot if it was a hit
--Fire until both cases above have been executed     
+1. Start a game and place all ships
+1. Fire on their board
+1. Check to see that the AI fired upon the player's board
+1. Fire on their board
+1. Check to see if the shot is another random location if the previous shot was a miss
+1. Fire again
+1. Check to see if the shot is adjacent to the last shot if it was a hit
+1. Fire until both cases above have been executed     
 
 
 Dakota Zaengle:
