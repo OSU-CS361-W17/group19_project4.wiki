@@ -20,7 +20,13 @@ Confirmation:
 
 
 Dakota Zaengle:
-As a 'By the rules' player, I want to be able to play the game without accidentally changing difficulty so I don't change the AI mid game.
+Card:
+As a 'By the rules' player, I want to be able to choose a difficulty so I can play at my skill level.
+
+Conversation:
+Developer: Should the difficulty be change-able mid game?
+
+User: No, that would be both disorienting for the player, and cheating.
 
 Developer: How should you select difficulty?
 
@@ -30,6 +36,11 @@ Developer: How should the selection be displayed? When should it be displayed?
 
 User: I don't want the page to reload, so on the same page would be best. At the beginning before I do anything would be the best time to select difficulty.
 
-Test to see if the user can get into the game without selecting a difficulty.
-Test if the difficulty is actually changed, does the AI place things according to the selected difficulty. Does the AI fire according to the selected difficulty.
+Confirmation:
+1. Load the page and see the new Difficulty Selection window.
+1. Try to get out of the window without selecting a difficulty.
+1. Select Easy/Hard.
+1. Place ships.
+1. See if the AI has either placed ships in given positions (easy) or random positions (hard).
+    This will confirm that easy/hard selection has been passed to the server and the server has responded to it.
 
