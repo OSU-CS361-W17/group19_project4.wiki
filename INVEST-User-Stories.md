@@ -20,19 +20,20 @@ Confirmation:
 
 
 Dakota Zaengle:
+
 Card:
 As a 'By the rules' player, I want to be able to choose a difficulty so I can play at my skill level.
 
 Conversation:
-Developer: Should the difficulty be change-able mid game?
+*Developer: Should the difficulty be change-able mid game?
 
 User: No, that would be both disorienting for the player, and cheating.
 
-Developer: How should you select difficulty?
+*Developer: How should you select difficulty?
 
 User: Easy/Hard buttons would be nice, all the drop-downs are exhausting.
 
-Developer: How should the selection be displayed? When should it be displayed?
+*Developer: How should the selection be displayed? When should it be displayed?
 
 User: I don't want the page to reload, so on the same page would be best. At the beginning before I do anything would be the best time to select difficulty.
 
