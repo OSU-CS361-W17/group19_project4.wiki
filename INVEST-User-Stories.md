@@ -46,3 +46,14 @@ Confirmation:
 1. See if the AI has either placed ships in given positions (easy) or random positions (hard).
     This will confirm that easy/hard selection has been passed to the server and the server has responded to it.
 
+Juan Mugica
+Card:
+As a battleship player, I would like the ai to place ships in an easy, repetitive way so I can familiarize myself with the workings of the game. I would also like the option for a harder mode where the placing is random and always different.
+
+Conversation:
+*The ai should place ships in the same manner whenever set to easy
+*The ai should place ships in a random and more complex way when the game is set to hard
+
+Confirmation:
+1. There will be a hard coded set of coordinates and orientations set for the easier difficulty.
+1. There will be a method that will randomize the orientations and coordinates of the ship placements, always ensuring no overlaps.
