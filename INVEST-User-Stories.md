@@ -1,4 +1,5 @@
-Mark Sprouse
+Mark Sprouse:
+
 Card:
 As a Battleship Player, I want the AI in hard-mode to respond to its hits in order to increase its chances of hitting my ships so that the difficulty is higher and the challenge is greater.
 
